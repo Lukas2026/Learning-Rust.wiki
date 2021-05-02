@@ -5,4 +5,4 @@ This is my learning progress of [Rust](https://www.rust-lang.org/)!
 
 #recommend reading:
 
- * [Tour of rust](https://tourofrust.com/)
+ * Tour of rust:https://tourofrust.com/  ->
